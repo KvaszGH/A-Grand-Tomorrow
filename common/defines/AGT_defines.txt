@@ -1,5 +1,6 @@
 ﻿NEconomy = {
 	MIN_CONSTRUCTION_EFFICIENCY = 0.20 # By default: 0.05					# Construction efficiency cannot go below this amount
+	ECONOMY_OF_SCALE_START_LEVEL = 10 # By default: 1					# Level at which buildings start getting economy of scale bonuses. Levels lower than this value provide no bonus [>=1]
 }
 
 NPops = {
