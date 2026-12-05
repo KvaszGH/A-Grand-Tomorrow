@@ -1,12 +1,17 @@
 {
   "name" : "A Grand Tomorrow",
-	"id" : "",
-  "version" : "",
-  "supported_game_version" : "",
-  "short_description" : "",
-  "tags" : [],
+	"id" : "AGT",
+  "version" : "0.1",
+  "supported_game_version" : "1.15.*",
+  "short_description" : "Victoria 3: A Grand Tomorrow",
+  "tags" : [
+		"Gameplay",
+		"Total Conversion"
+  ],
   "relationships" : [],
   "game_custom_data" : {
-    "multiplayer_synchronized" : true
+    "multiplayer_synchronized" : true,
+		"replace_paths" : [
+		]
   }
 }
