@@ -4,4 +4,5 @@
 
 NPops = {
 	WORKING_ADULT_RATIO_BASE = 0.35	# By default: 0.25			# Base ratio of working adults to dependents, this can be overridden by pop type definition and country modifiers.
+	DEPENDENT_CONSUMPTION_RATIO = 0.75 # By default: 0.50			# Dependents consume this multiple of Needs compared to Working Adults
 }
