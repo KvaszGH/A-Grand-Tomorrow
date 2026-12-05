@@ -1,0 +1,7 @@
+﻿NEconomy = {
+	MIN_CONSTRUCTION_EFFICIENCY = 0.20 # By default: 0.05					# Construction efficiency cannot go below this amount
+}
+
+NPops = {
+	WORKING_ADULT_RATIO_BASE = 0.35	# By default: 0.25			# Base ratio of working adults to dependents, this can be overridden by pop type definition and country modifiers.
+}
