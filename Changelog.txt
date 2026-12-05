@@ -2,3 +2,4 @@
 
 Minimum construction efficiency in a state: 0.05 -> 0.20
 Default workforce ratio: 0.25 -> 0.35
+Various AI adjustments to make it more capable
