@@ -673,9 +673,9 @@ dialectics = {
 	texture = "gfx/interface/icons/invention_icons/dialectics.dds"
 	category = society
 
-	modifier = {
-		country_institution_schools_max_investment_add = 1
-	}
+	#modifier = {
+	#	country_institution_schools_max_investment_add = 1
+	#}
 
 	unlocking_technologies = {
 		empiricism
