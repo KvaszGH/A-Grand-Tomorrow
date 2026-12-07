@@ -862,6 +862,8 @@
  state_building_port_max_level_add_desc:0 "A bonus or penalty to the maximum level of $building_port$ buildings."
  state_building_construction_sector_max_level_add:0 "$building_construction_sector$ Max Level"
  state_building_construction_sector_max_level_add_desc:0 "A bonus or penalty to the maximum level of $building_construction_sector$ buildings."
+ state_building_university_max_level_add:0 "$building_university$ Max Level"
+ state_building_university_max_level_add_desc:0 "A bonus or penalty to the maximum level of $building_university$ buildings."
  state_building_barrack_max_level_add:0 "$building_barrack$ Max Level"
  state_building_barrack_max_level_add_desc:0 "A bonus or penalty to the maximum level of $building_barrack$ buildings."
  state_building_conscription_center_max_level_add:0 "Maximum Conscription Limit"

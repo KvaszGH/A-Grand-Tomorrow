@@ -227,6 +227,7 @@ academia = {
 
 	modifier = {
 		state_education_access_wealth_add = 0.005
+		state_building_university_max_level_add = 5
 	}
 
 	unlocking_technologies = {
@@ -673,9 +674,9 @@ dialectics = {
 	texture = "gfx/interface/icons/invention_icons/dialectics.dds"
 	category = society
 
-	#modifier = {
-	#	country_institution_schools_max_investment_add = 1
-	#}
+	modifier = {
+		state_building_university_max_level_add = 5
+	}
 
 	unlocking_technologies = {
 		empiricism
@@ -1593,6 +1594,7 @@ film = {
 
 	modifier = {
 		country_prestige_mult = 0.05
+		state_building_university_max_level_add = 5
 	}
 
 	unlocking_technologies = {
