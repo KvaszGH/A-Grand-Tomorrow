@@ -1,0 +1,804 @@
+﻿character_battle_condition_dug_in_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_charted_terrain_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_rapid_advance_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_camouflaged_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_logistics_secured_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_mud_mult={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_broken_supply_line_mult={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_exhausted_mult={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_lost_mult={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_surprise_maneuver_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_aggressive_maneuver_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_careful_maneuver_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_blunder_mult={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_poor_visibility_mult={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_good_visibility_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_battle_condition_rough_waters_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+character_battle_condition_strong_winds_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+character_battle_condition_death_from_below_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+character_battle_condition_ramming_maneuver_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+character_battle_condition_guerilla_ambush_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+		tags = { army }
+	}
+}
+
+character_expedition_events_explorer_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+country_expedition_events_explorer_mult={
+	script_only = yes
+	decimals=0
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_in_government_attraction_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_total_combat_width_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+state_trade_center_max_limit_add={
+	script_only = yes
+	decimals=0
+	color=good
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_naval_condition_strong_winds_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_naval_condition_calm_waters_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_naval_condition_fog_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_naval_condition_cyclone_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_naval_condition_ice_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_naval_condition_rough_waters_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+battle_naval_condition_tropical_storm_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_moderate_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_traditionalist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_traditionalist_minoritarian_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_nihilist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_republican_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_radical_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_reformer_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_feminist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_abolitionist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_slaver_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_pacifist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_jingoist_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_royalist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_state_socialist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_communist_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_vanguardist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_fascist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_anarchist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_ethno_nationalist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_theocrat_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_market_liberal_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_luddite_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_authoritarian_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_protectionist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_humanitarian_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_jacksonian_democrat_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_positivist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_land_reformer_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_integralist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_liberal_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_corporatist_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_humanitarian_royalist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_despotic_utopian_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_utilitarian_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_sovereignist_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_utopian_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_modernizer_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_carlist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_carlist_2_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_miguelist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_miguelist_2_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_ilustrado_leader_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_mitogaku_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_shojoi_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_orleanist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_legitimist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+interest_group_ideology_bonapartist_leader_chance_mult={
+	script_only = yes
+	decimals=0
+	color=neutral
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
