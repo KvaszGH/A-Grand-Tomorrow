@@ -16,6 +16,7 @@ law_child_labor_allowed = {
 		state_peasants_mortality_mult = 0.05
 
 		state_working_adult_ratio_add = 0.05
+		state_dependent_wage_mult = 0.15
 	}
 
 	ai_will_do = {
@@ -52,6 +53,7 @@ law_restricted_child_labor = {
 		state_peasants_mortality_mult = 0.02
 
 		state_working_adult_ratio_add = 0.02
+		state_dependent_wage_mult = 0.10
 
 		country_institution_schools_max_investment_add = 1
 	}
