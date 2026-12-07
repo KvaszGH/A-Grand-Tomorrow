@@ -10,8 +10,8 @@ state_trait_black_soil = {
 	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
 
 	modifier = {
-		building_group_bg_agriculture_throughput_add = 0.15
-		building_group_bg_plantations_throughput_add = 0.15
+		building_group_bg_agriculture_throughput_add = 0.35
+		building_group_bg_plantations_throughput_add = 0.35
 	}
 }
 
@@ -106,8 +106,8 @@ state_trait_pannonian_plain = {
 	icon = "gfx/interface/icons/state_trait_icons/good_soils.dds"
 
 	modifier = {
-		building_group_bg_agriculture_throughput_add = 0.1
-        building_group_bg_ranching_throughput_add = 0.1
+		building_group_bg_agriculture_throughput_add = 0.15
+        building_group_bg_ranching_throughput_add = 0.15
 	}
 }
 
