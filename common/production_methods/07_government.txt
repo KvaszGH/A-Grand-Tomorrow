@@ -224,7 +224,7 @@ pm_scholastic_education = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 1
+			country_weekly_innovation_add = 2
 		}
 	}
 
@@ -255,7 +255,7 @@ pm_philosophy_department = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 1.5
+			country_weekly_innovation_add = 3
 		}
 	}
 
@@ -286,7 +286,7 @@ pm_analytical_philosophy_department = {
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_weekly_innovation_add = 2
+			country_weekly_innovation_add = 4
 		}
 	}
 
