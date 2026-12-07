@@ -29,7 +29,7 @@
 		
 		set_institution_investment_level = {
 			institution = institution_schools
-			level = 3
+			level = 2
 		}
 
 		active_law:lawgroup_education_system ?= { # Public Schools
