@@ -297,7 +297,7 @@ KUK = {
 }
 
 DEN = {
-	color = { 153 116 93 }
+	color = { 153 99 65 }
 
 	country_type = recognized
 
