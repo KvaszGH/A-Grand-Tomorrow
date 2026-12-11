@@ -45,7 +45,7 @@ principle_construction_2 = {
 		building_group_bg_construction_infrastructure_usage_mult = -0.75
 
 		# Members get a +10% Construction Efficiency modifier
-		state_construction_mult = 0.1
+		building_construction_sector_throughput_add = 0.10
 	}
 
 	ai_weight = {
@@ -60,8 +60,9 @@ principle_construction_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
 
-		state_construction_mult = 0.1
+		building_construction_sector_throughput_add = 0.15
 		building_group_bg_construction_infrastructure_usage_mult = -0.75
+		state_building_construction_sector_max_level_add = 5
 
 		# Members can form Construction type Companies unlock triggers in the company
 	}
@@ -681,7 +682,7 @@ principle_food_standardization_2 = {
 		building_group_bg_agriculture_throughput_add = 0.1
 
 		# Lower mortality
-		state_mortality_mult = -0.1
+		state_mortality_mult = -0.05
 	}
 
 	ai_weight = {
@@ -695,11 +696,11 @@ principle_food_standardization_3 = {
 
 	member_modifier = {
 		# Modifiers from previous level(s)
-		building_group_bg_agriculture_throughput_add = 0.1
-		state_mortality_mult = -0.1
+		building_group_bg_agriculture_throughput_add = 0.15
+		state_mortality_mult = -0.05
 
 		# Higher SoL
-		state_standard_of_living_add = 1
+		#state_standard_of_living_add = 1
 
 		#Unlocks a PM for Food Industries
 	}
@@ -1282,7 +1283,7 @@ principle_freedom_of_movement_2 = {
 		state_migration_quota_mult = 0.25
 
 		# Increases chance to be picked for mass migrations
-		country_mass_migration_attraction_mult = 0.5
+		country_mass_migration_attraction_mult = 0.1 # 0.5
 	}
 
 	ai_weight = {
@@ -1297,7 +1298,7 @@ principle_freedom_of_movement_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
 		state_migration_quota_mult = 0.25
-		country_mass_migration_attraction_mult = 0.5
+		country_mass_migration_attraction_mult = 0.2 # 0.5
 	}
 
 	power_bloc_modifier = {
