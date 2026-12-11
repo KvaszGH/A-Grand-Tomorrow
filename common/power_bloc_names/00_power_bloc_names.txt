@@ -1011,6 +1011,13 @@ DEVLET_I__ALIYE = {
 	}
 }
 
+FRENCH_EMPIRE = {
+	trigger = {
+		scope:selected_identity = identity:identity_sovereign_empire
+		c:FRA ?= this
+	}
+}
+
 lone_star_league = {
 	trigger = {
 		c:TEX ?= this
