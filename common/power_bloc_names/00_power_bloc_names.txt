@@ -1018,6 +1018,13 @@ FRENCH_EMPIRE = {
 	}
 }
 
+BOSTON_TREATY = {
+	trigger = {
+		scope:selected_identity = identity:identity_ideological_union
+		c:USA ?= this
+	}
+}
+
 lone_star_league = {
 	trigger = {
 		c:TEX ?= this

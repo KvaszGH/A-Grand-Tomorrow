@@ -165,4 +165,25 @@
 			}
 		}
 	}
+	
+	c:USA ?= {
+		create_power_bloc = {
+			name = BOSTON_TREATY
+			map_color = { 109 206 234 }
+
+			founding_date = 1815.2.17
+			identity = identity_ideological_union
+			principle = principle_ideological_truth_1
+
+			# subjects are automatically part of the bloc
+		}
+		if = {
+			limit = {
+				has_dlc_feature = power_bloc_features
+			}
+			power_bloc = {
+				add_principle = principle_freedom_of_movement_1
+			}
+		}
+	}
 }
