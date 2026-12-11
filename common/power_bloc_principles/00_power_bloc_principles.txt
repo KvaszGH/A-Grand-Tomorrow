@@ -1702,7 +1702,7 @@ principle_companies_2 = {
 		country_company_throughput_bonus_add = 0.1
 
 		# Adds one free company charter
-		country_free_charters_add = 1
+		country_free_charters_add = 2
 	}
 
 	ai_weight = {
@@ -1717,10 +1717,11 @@ principle_companies_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
 		country_company_throughput_bonus_add = 0.1
-		country_free_charters_add = 1
+		country_company_construction_efficiency_bonus_add = 0.1
+		country_free_charters_add = 4
 
 		# Adds one company slot
-		country_max_companies_add = 1
+		#country_max_companies_add = 1
 	}
 
 	ai_weight = {
