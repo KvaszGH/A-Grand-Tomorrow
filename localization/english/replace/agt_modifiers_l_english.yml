@@ -1,0 +1,5 @@
+﻿l_english:
+
+ state_building_university_max_level_add:0 "$building_university$ Max Level"
+ state_building_university_max_level_add_desc:0 "A bonus or penalty to the maximum level of $building_university$ buildings."
+ 
