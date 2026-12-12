@@ -978,7 +978,7 @@ acw_events.9 = {
 			}
 		}
 		else = {
-			s:STATE_DISTRICT_OF_COLUMBIA ?= {
+			s:STATE_MARYLAND ?= {
 				random_scope_state = {
 					save_scope_as = acw_victory_capital_scope
 				}

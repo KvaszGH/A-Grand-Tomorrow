@@ -1,48 +1,4 @@
 ﻿BUILDINGS={
-	s:STATE_DISTRICT_OF_COLUMBIA={
-		region_state:USA={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:USA"
-						levels=10
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_secular_bureaucrats" "pm_professional_bureaucrats" "pm_horizontal_drawer_cabinets" }
-			}
-			create_building={
-				building="building_port"
-				add_ownership={
-					country={
-						country="c:USA"
-						levels=1
-					}
-				}
-				subsidized=yes
-				reserves=1
-				activate_production_methods={ "pm_basic_port"}
-			}
-			create_building={
-				building="building_white_house"
-				level=1
-			}
-		}
-	}
-	if = {
-		limit = {
-			has_american_buildings_dlc_trigger = yes
-		}
-		s:STATE_DISTRICT_OF_COLUMBIA={
-			region_state:USA={
-				create_building={
-					building="building_capitol_hill"
-					level=1
-				}
-			}
-		}
-	}
 	s:STATE_LOUISIANA={
 		region_state:USA={
 			create_building={
@@ -1428,11 +1384,15 @@
 	s:STATE_MARYLAND={
 		region_state:USA={
 			create_building={
+				building="building_white_house"
+				level=1
+			}
+			create_building={
 				building="building_government_administration"
 				add_ownership={
 					country={
 						country="c:USA"
-						levels=1
+						levels=12
 					}
 				}
 				reserves=1
@@ -1470,7 +1430,7 @@
 					building={
 						type="building_fishing_wharf"
 						country="c:USA"
-						levels=3
+						levels=4
 						region="STATE_MARYLAND"
 					}
 				}
@@ -1495,40 +1455,12 @@
 				add_ownership={
 					country={
 						country="c:USA"
-						levels=2
+						levels=3
 					}
 				}
 				subsidized=yes
 				reserves=1
 				activate_production_methods={ "pm_basic_port" }
-			}
-		}
-	}
-	s:STATE_DELAWARE={
-		region_state:USA={
-			create_building={
-				building="building_government_administration"
-				add_ownership={
-					country={
-						country="c:USA"
-						levels=1
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_horizontal_drawer_cabinets" "pm_professional_bureaucrats" "pm_secular_bureaucrats" }
-			}
-			create_building={
-				building="building_fishing_wharf"
-				add_ownership={
-					building={
-						type="building_fishing_wharf"
-						country="c:USA"
-						levels=1
-						region="STATE_DELAWARE"
-					}
-				}
-				reserves=1
-				activate_production_methods={ "pm_fishing_trawlers" "pm_unrefrigerated"  }
 			}
 			create_building={
 				building="building_livestock_ranch"
@@ -1537,7 +1469,7 @@
 						type="building_livestock_ranch"
 						country="c:USA"
 						levels=1
-						region="STATE_DELAWARE"
+						region="STATE_MARYLAND"
 					}
 				}
 				reserves=1
@@ -1550,11 +1482,24 @@
 						type="building_explosives_factory"
 						country="c:USA"
 						levels=1
-						region="STATE_DELAWARE"
+						region="STATE_MARYLAND"
 					}
 				}
 				reserves=1
 				activate_production_methods={ "pm_leblanc_process"  }
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_american_buildings_dlc_trigger = yes
+		}
+		s:STATE_MARYLAND={
+			region_state:USA={
+				create_building={
+					building="building_capitol_hill"
+					level=1
+				}
 			}
 		}
 	}

@@ -168,7 +168,7 @@ on_monthly_pulse_prison_sentences_effect = {
 on_monthly_pulse_usa_capital_modifier_effect = {
 	if = {
 		limit = {
-			NOT = { capital.state_region = s:STATE_DISTRICT_OF_COLUMBIA }
+			NOT = { capital.state_region = s:STATE_MARYLAND }
 			NOT = { has_modifier = usa_capital_relocated }
 		}
 
@@ -177,7 +177,7 @@ on_monthly_pulse_usa_capital_modifier_effect = {
 	}
 	else_if = {
 		limit = {
-			capital.state_region = s:STATE_DISTRICT_OF_COLUMBIA
+			capital.state_region = s:STATE_MARYLAND
 			NOT = { has_modifier = usa_capital_intact }
 		}
 
